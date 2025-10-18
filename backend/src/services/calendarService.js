@@ -1,0 +1,3 @@
+exports.getEventsForLocation = (locationId) => {
+  return [];
+};
